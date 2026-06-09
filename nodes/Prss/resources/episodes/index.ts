@@ -15,8 +15,8 @@ export const episodesDescription: INodeProperties[] = [
 			},
 			"options": [
 				{
-					"name": "GET Api V 2 Episodes",
-					"value": "GET Api V 2 Episodes",
+					"name": "GET API v2 Episodes",
+					"value": "GET API v2 Episodes",
 					"action": "Gets episodes matching the given criteria.",
 					"description": "Gets episodes matching the given criteria.",
 					"routing": {
@@ -43,13 +43,13 @@ export const episodesDescription: INodeProperties[] = [
 						"Episodes"
 					],
 					"operation": [
-						"GET Api V 2 Episodes"
+						"GET API v2 Episodes"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Id",
+			"displayName": "ID",
 			"name": "id",
 			"description": "Matches on the ID of the episode.",
 			"default": 0,
@@ -68,7 +68,7 @@ export const episodesDescription: INodeProperties[] = [
 						"Episodes"
 					],
 					"operation": [
-						"GET Api V 2 Episodes"
+						"GET API v2 Episodes"
 					]
 				}
 			}
@@ -93,7 +93,7 @@ export const episodesDescription: INodeProperties[] = [
 						"Episodes"
 					],
 					"operation": [
-						"GET Api V 2 Episodes"
+						"GET API v2 Episodes"
 					]
 				}
 			}
@@ -118,13 +118,13 @@ export const episodesDescription: INodeProperties[] = [
 						"Episodes"
 					],
 					"operation": [
-						"GET Api V 2 Episodes"
+						"GET API v2 Episodes"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Program Id",
+			"displayName": "Program ID",
 			"name": "programId",
 			"required": true,
 			"description": "Matches on the ID of the program that owns the episode.",
@@ -144,7 +144,7 @@ export const episodesDescription: INodeProperties[] = [
 						"Episodes"
 					],
 					"operation": [
-						"GET Api V 2 Episodes"
+						"GET API v2 Episodes"
 					]
 				}
 			}
@@ -169,7 +169,7 @@ export const episodesDescription: INodeProperties[] = [
 						"Episodes"
 					],
 					"operation": [
-						"GET Api V 2 Episodes"
+						"GET API v2 Episodes"
 					]
 				}
 			}
@@ -194,13 +194,13 @@ export const episodesDescription: INodeProperties[] = [
 						"Episodes"
 					],
 					"operation": [
-						"GET Api V 2 Episodes"
+						"GET API v2 Episodes"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Order By Id",
+			"displayName": "Order By ID",
 			"name": "orderById",
 			"description": "The sort order of the list of episodes, based on episode ID. If unspecified, the episodes are returned in random order. If using paging to iterate through the results, sort order should be specified.",
 			"default": "asc",
@@ -229,7 +229,7 @@ export const episodesDescription: INodeProperties[] = [
 						"Episodes"
 					],
 					"operation": [
-						"GET Api V 2 Episodes"
+						"GET API v2 Episodes"
 					]
 				}
 			}

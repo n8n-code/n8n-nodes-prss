@@ -15,8 +15,8 @@ export const segmentsDescription: INodeProperties[] = [
 			},
 			"options": [
 				{
-					"name": "GET Api V 2 Segments",
-					"value": "GET Api V 2 Segments",
+					"name": "GET API v2 Segments",
+					"value": "GET API v2 Segments",
 					"action": "Returns the segments matching the query parameters.",
 					"description": "Returns the segments matching the query parameters.",
 					"routing": {
@@ -27,8 +27,8 @@ export const segmentsDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "POST Api V 2 Segments",
-					"value": "POST Api V 2 Segments",
+					"name": "POST API v2 Segments",
+					"value": "POST API v2 Segments",
 					"action": "Creates a new segment.",
 					"description": "Creates a new segment.",
 					"routing": {
@@ -39,8 +39,8 @@ export const segmentsDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "DELETE Api V 2 Segments",
-					"value": "DELETE Api V 2 Segments",
+					"name": "DELETE API v2 Segments",
+					"value": "DELETE API v2 Segments",
 					"action": "Deletes the segment with the given ID.",
 					"description": "Deletes the segment with the given ID.",
 					"routing": {
@@ -51,8 +51,8 @@ export const segmentsDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "GET Api V 2 Segments Content",
-					"value": "GET Api V 2 Segments Content",
+					"name": "GET API v2 Segments Content",
+					"value": "GET API v2 Segments Content",
 					"action": "UNDER DEVELOPMENT - Returns the audio content segment matching the given ID.",
 					"description": "UNDER DEVELOPMENT - Returns the audio content segment matching the given ID.",
 					"routing": {
@@ -79,13 +79,13 @@ export const segmentsDescription: INodeProperties[] = [
 						"Segments"
 					],
 					"operation": [
-						"GET Api V 2 Segments"
+						"GET API v2 Segments"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Episode Id",
+			"displayName": "Episode ID",
 			"name": "episodeId",
 			"required": true,
 			"description": "The ID of the episode that owns the segment.",
@@ -105,7 +105,7 @@ export const segmentsDescription: INodeProperties[] = [
 						"Segments"
 					],
 					"operation": [
-						"GET Api V 2 Segments"
+						"GET API v2 Segments"
 					]
 				}
 			}
@@ -129,7 +129,7 @@ export const segmentsDescription: INodeProperties[] = [
 						"Segments"
 					],
 					"operation": [
-						"GET Api V 2 Segments"
+						"GET API v2 Segments"
 					]
 				}
 			}
@@ -154,7 +154,7 @@ export const segmentsDescription: INodeProperties[] = [
 						"Segments"
 					],
 					"operation": [
-						"GET Api V 2 Segments"
+						"GET API v2 Segments"
 					]
 				}
 			}
@@ -179,13 +179,13 @@ export const segmentsDescription: INodeProperties[] = [
 						"Segments"
 					],
 					"operation": [
-						"GET Api V 2 Segments"
+						"GET API v2 Segments"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Order By Id",
+			"displayName": "Order By ID",
 			"name": "orderById",
 			"description": "The sort order of the list of segments, based on segment ID. If unspecified, the segments are returned in random order. If using paging to iterate through the results, sort order should be specified.",
 			"default": "asc",
@@ -214,7 +214,7 @@ export const segmentsDescription: INodeProperties[] = [
 						"Segments"
 					],
 					"operation": [
-						"GET Api V 2 Segments"
+						"GET API v2 Segments"
 					]
 				}
 			}
@@ -233,7 +233,7 @@ export const segmentsDescription: INodeProperties[] = [
 						"Segments"
 					],
 					"operation": [
-						"POST Api V 2 Segments"
+						"POST API v2 Segments"
 					]
 				}
 			}
@@ -249,7 +249,7 @@ export const segmentsDescription: INodeProperties[] = [
 						"Segments"
 					],
 					"operation": [
-						"POST Api V 2 Segments"
+						"POST API v2 Segments"
 					]
 				}
 			}
@@ -268,7 +268,7 @@ export const segmentsDescription: INodeProperties[] = [
 						"Segments"
 					],
 					"operation": [
-						"DELETE Api V 2 Segments"
+						"DELETE API v2 Segments"
 					]
 				}
 			}
@@ -287,7 +287,7 @@ export const segmentsDescription: INodeProperties[] = [
 						"Segments"
 					],
 					"operation": [
-						"GET Api V 2 Segments Content"
+						"GET API v2 Segments Content"
 					]
 				}
 			}

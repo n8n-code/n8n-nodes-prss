@@ -15,8 +15,8 @@ export const piecesDescription: INodeProperties[] = [
 			},
 			"options": [
 				{
-					"name": "GET Api V 2 Pieces",
-					"value": "GET Api V 2 Pieces",
+					"name": "GET API v2 Pieces",
+					"value": "GET API v2 Pieces",
 					"action": "Returns the pieces matching the query parameters.",
 					"description": "Returns the pieces matching the query parameters.",
 					"routing": {
@@ -27,8 +27,8 @@ export const piecesDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "POST Api V 2 Pieces",
-					"value": "POST Api V 2 Pieces",
+					"name": "POST API v2 Pieces",
+					"value": "POST API v2 Pieces",
 					"action": "Create a new piece.",
 					"description": "Create a new piece.",
 					"routing": {
@@ -39,8 +39,8 @@ export const piecesDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "DELETE Api V 2 Pieces",
-					"value": "DELETE Api V 2 Pieces",
+					"name": "DELETE API v2 Pieces",
+					"value": "DELETE API v2 Pieces",
 					"action": "Deletes the piece with the given ID.",
 					"description": "Deletes the piece with the given ID.",
 					"routing": {
@@ -67,13 +67,13 @@ export const piecesDescription: INodeProperties[] = [
 						"Pieces"
 					],
 					"operation": [
-						"GET Api V 2 Pieces"
+						"GET API v2 Pieces"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Episode Id",
+			"displayName": "Episode ID",
 			"name": "episodeId",
 			"required": true,
 			"description": "The ID of the episode that owns the piece.",
@@ -93,7 +93,7 @@ export const piecesDescription: INodeProperties[] = [
 						"Pieces"
 					],
 					"operation": [
-						"GET Api V 2 Pieces"
+						"GET API v2 Pieces"
 					]
 				}
 			}
@@ -112,7 +112,7 @@ export const piecesDescription: INodeProperties[] = [
 						"Pieces"
 					],
 					"operation": [
-						"POST Api V 2 Pieces"
+						"POST API v2 Pieces"
 					]
 				}
 			}
@@ -137,7 +137,7 @@ export const piecesDescription: INodeProperties[] = [
 						"Pieces"
 					],
 					"operation": [
-						"POST Api V 2 Pieces"
+						"POST API v2 Pieces"
 					]
 				}
 			}
@@ -162,7 +162,7 @@ export const piecesDescription: INodeProperties[] = [
 						"Pieces"
 					],
 					"operation": [
-						"POST Api V 2 Pieces"
+						"POST API v2 Pieces"
 					]
 				}
 			}
@@ -187,14 +187,14 @@ export const piecesDescription: INodeProperties[] = [
 						"Pieces"
 					],
 					"operation": [
-						"POST Api V 2 Pieces"
+						"POST API v2 Pieces"
 					]
 				}
 			}
 		},
 		{
 			"required": true,
-			"displayName": "Episode Id",
+			"displayName": "Episode ID",
 			"name": "episodeId",
 			"type": "number",
 			"default": 0,
@@ -213,7 +213,7 @@ export const piecesDescription: INodeProperties[] = [
 						"Pieces"
 					],
 					"operation": [
-						"POST Api V 2 Pieces"
+						"POST API v2 Pieces"
 					]
 				}
 			}
@@ -238,13 +238,13 @@ export const piecesDescription: INodeProperties[] = [
 						"Pieces"
 					],
 					"operation": [
-						"POST Api V 2 Pieces"
+						"POST API v2 Pieces"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Id",
+			"displayName": "ID",
 			"name": "id",
 			"type": "number",
 			"default": 0,
@@ -263,7 +263,7 @@ export const piecesDescription: INodeProperties[] = [
 						"Pieces"
 					],
 					"operation": [
-						"POST Api V 2 Pieces"
+						"POST API v2 Pieces"
 					]
 				}
 			}
@@ -288,7 +288,7 @@ export const piecesDescription: INodeProperties[] = [
 						"Pieces"
 					],
 					"operation": [
-						"POST Api V 2 Pieces"
+						"POST API v2 Pieces"
 					]
 				}
 			}
@@ -313,7 +313,7 @@ export const piecesDescription: INodeProperties[] = [
 						"Pieces"
 					],
 					"operation": [
-						"POST Api V 2 Pieces"
+						"POST API v2 Pieces"
 					]
 				}
 			}
@@ -338,7 +338,7 @@ export const piecesDescription: INodeProperties[] = [
 						"Pieces"
 					],
 					"operation": [
-						"POST Api V 2 Pieces"
+						"POST API v2 Pieces"
 					]
 				}
 			}
@@ -363,7 +363,7 @@ export const piecesDescription: INodeProperties[] = [
 						"Pieces"
 					],
 					"operation": [
-						"POST Api V 2 Pieces"
+						"POST API v2 Pieces"
 					]
 				}
 			}
@@ -388,7 +388,7 @@ export const piecesDescription: INodeProperties[] = [
 						"Pieces"
 					],
 					"operation": [
-						"POST Api V 2 Pieces"
+						"POST API v2 Pieces"
 					]
 				}
 			}
@@ -414,7 +414,7 @@ export const piecesDescription: INodeProperties[] = [
 						"Pieces"
 					],
 					"operation": [
-						"POST Api V 2 Pieces"
+						"POST API v2 Pieces"
 					]
 				}
 			}
@@ -440,7 +440,7 @@ export const piecesDescription: INodeProperties[] = [
 						"Pieces"
 					],
 					"operation": [
-						"POST Api V 2 Pieces"
+						"POST API v2 Pieces"
 					]
 				}
 			}
@@ -465,7 +465,7 @@ export const piecesDescription: INodeProperties[] = [
 						"Pieces"
 					],
 					"operation": [
-						"POST Api V 2 Pieces"
+						"POST API v2 Pieces"
 					]
 				}
 			}
@@ -491,7 +491,7 @@ export const piecesDescription: INodeProperties[] = [
 						"Pieces"
 					],
 					"operation": [
-						"POST Api V 2 Pieces"
+						"POST API v2 Pieces"
 					]
 				}
 			}
@@ -510,7 +510,7 @@ export const piecesDescription: INodeProperties[] = [
 						"Pieces"
 					],
 					"operation": [
-						"DELETE Api V 2 Pieces"
+						"DELETE API v2 Pieces"
 					]
 				}
 			}

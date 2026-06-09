@@ -15,8 +15,8 @@ export const programsDescription: INodeProperties[] = [
 			},
 			"options": [
 				{
-					"name": "GET Api V 2 Programs Search",
-					"value": "GET Api V 2 Programs Search",
+					"name": "GET API v2 Programs Search",
+					"value": "GET API v2 Programs Search",
 					"action": "Optimized free-text search for programs using various filters.",
 					"description": "Optimized free-text search for programs using various filters.",
 					"routing": {
@@ -27,8 +27,8 @@ export const programsDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "GET Api V 2 Programs",
-					"value": "GET Api V 2 Programs",
+					"name": "GET API v2 Programs",
+					"value": "GET API v2 Programs",
 					"action": "Returns the program matching the given ID.",
 					"description": "Returns the program matching the given ID.",
 					"routing": {
@@ -55,7 +55,7 @@ export const programsDescription: INodeProperties[] = [
 						"Programs"
 					],
 					"operation": [
-						"GET Api V 2 Programs Search"
+						"GET API v2 Programs Search"
 					]
 				}
 			}
@@ -80,7 +80,7 @@ export const programsDescription: INodeProperties[] = [
 						"Programs"
 					],
 					"operation": [
-						"GET Api V 2 Programs Search"
+						"GET API v2 Programs Search"
 					]
 				}
 			}
@@ -105,7 +105,7 @@ export const programsDescription: INodeProperties[] = [
 						"Programs"
 					],
 					"operation": [
-						"GET Api V 2 Programs Search"
+						"GET API v2 Programs Search"
 					]
 				}
 			}
@@ -130,7 +130,7 @@ export const programsDescription: INodeProperties[] = [
 						"Programs"
 					],
 					"operation": [
-						"GET Api V 2 Programs Search"
+						"GET API v2 Programs Search"
 					]
 				}
 			}
@@ -149,7 +149,7 @@ export const programsDescription: INodeProperties[] = [
 						"Programs"
 					],
 					"operation": [
-						"GET Api V 2 Programs"
+						"GET API v2 Programs"
 					]
 				}
 			}

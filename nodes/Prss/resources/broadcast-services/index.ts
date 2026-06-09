@@ -15,8 +15,8 @@ export const broadcastServicesDescription: INodeProperties[] = [
 			},
 			"options": [
 				{
-					"name": "GET Api V 2 Broadcastservices",
-					"value": "GET Api V 2 Broadcastservices",
+					"name": "GET API v2 Broadcastservices",
+					"value": "GET API v2 Broadcastservices",
 					"action": "Gets broadcast services matching the given criteria.",
 					"description": "Gets broadcast services matching the given criteria.",
 					"routing": {
@@ -43,7 +43,7 @@ export const broadcastServicesDescription: INodeProperties[] = [
 						"Broadcast Services"
 					],
 					"operation": [
-						"GET Api V 2 Broadcastservices"
+						"GET API v2 Broadcastservices"
 					]
 				}
 			}
@@ -68,7 +68,7 @@ export const broadcastServicesDescription: INodeProperties[] = [
 						"Broadcast Services"
 					],
 					"operation": [
-						"GET Api V 2 Broadcastservices"
+						"GET API v2 Broadcastservices"
 					]
 				}
 			}
@@ -93,13 +93,13 @@ export const broadcastServicesDescription: INodeProperties[] = [
 						"Broadcast Services"
 					],
 					"operation": [
-						"GET Api V 2 Broadcastservices"
+						"GET API v2 Broadcastservices"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Order By Id",
+			"displayName": "Order By ID",
 			"name": "orderById",
 			"description": "The sort order of the list of broadcast services, based on broadcast service ID. If unspecified, the broadcast services are returned in random order. If using paging to iterate through the results, sort order should be specified.",
 			"default": "asc",
@@ -128,7 +128,7 @@ export const broadcastServicesDescription: INodeProperties[] = [
 						"Broadcast Services"
 					],
 					"operation": [
-						"GET Api V 2 Broadcastservices"
+						"GET API v2 Broadcastservices"
 					]
 				}
 			}

@@ -11,14 +11,14 @@ import { spotsDescription } from './resources/spots';
 
 export class Prss implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'prss',
+		displayName: 'Prss',
 		name: 'N8nDevPrss',
 		icon: { light: 'file:./prss.svg', dark: 'file:./prss.dark.svg' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
 		description: 'ContentDepot hosts a range of API’s that allow clients to manage, discover, and obtain content. The API spans many parts of the ContentDepot functionality including MetaPub (a.k.a. metadata distrib..',
-		defaults: { name: 'prss' },
+		defaults: { name: 'Prss' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],

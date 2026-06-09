@@ -15,8 +15,8 @@ export const spotInsertionsDescription: INodeProperties[] = [
 			},
 			"options": [
 				{
-					"name": "GET Api V 2 Spotinsertions",
-					"value": "GET Api V 2 Spotinsertions",
+					"name": "GET API v2 Spotinsertions",
+					"value": "GET API v2 Spotinsertions",
 					"action": "Returns the spot insertions matching the query parameters.",
 					"description": "Returns the spot insertions matching the query parameters.",
 					"routing": {
@@ -27,8 +27,8 @@ export const spotInsertionsDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "POST Api V 2 Spotinsertions",
-					"value": "POST Api V 2 Spotinsertions",
+					"name": "POST API v2 Spotinsertions",
+					"value": "POST API v2 Spotinsertions",
 					"action": "Creates a new spot insertion.",
 					"description": "Creates a new spot insertion.",
 					"routing": {
@@ -39,8 +39,8 @@ export const spotInsertionsDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "DELETE Api V 2 Spotinsertions",
-					"value": "DELETE Api V 2 Spotinsertions",
+					"name": "DELETE API v2 Spotinsertions",
+					"value": "DELETE API v2 Spotinsertions",
 					"action": "Deletes the spot insertion with the given ID.",
 					"description": "Deletes the spot insertion with the given ID.",
 					"routing": {
@@ -67,7 +67,7 @@ export const spotInsertionsDescription: INodeProperties[] = [
 						"Spot Insertions"
 					],
 					"operation": [
-						"GET Api V 2 Spotinsertions"
+						"GET API v2 Spotinsertions"
 					]
 				}
 			}
@@ -92,7 +92,7 @@ export const spotInsertionsDescription: INodeProperties[] = [
 						"Spot Insertions"
 					],
 					"operation": [
-						"GET Api V 2 Spotinsertions"
+						"GET API v2 Spotinsertions"
 					]
 				}
 			}
@@ -117,13 +117,13 @@ export const spotInsertionsDescription: INodeProperties[] = [
 						"Spot Insertions"
 					],
 					"operation": [
-						"GET Api V 2 Spotinsertions"
+						"GET API v2 Spotinsertions"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Order By Id",
+			"displayName": "Order By ID",
 			"name": "orderById",
 			"description": "The sort order of the list of spot insertions, based on ID. If unspecified, the spot insertions are returned in random order. If using paging to iterate through the results, sort order should be specified.",
 			"default": "asc",
@@ -152,7 +152,7 @@ export const spotInsertionsDescription: INodeProperties[] = [
 						"Spot Insertions"
 					],
 					"operation": [
-						"GET Api V 2 Spotinsertions"
+						"GET API v2 Spotinsertions"
 					]
 				}
 			}
@@ -171,14 +171,14 @@ export const spotInsertionsDescription: INodeProperties[] = [
 						"Spot Insertions"
 					],
 					"operation": [
-						"POST Api V 2 Spotinsertions"
+						"POST API v2 Spotinsertions"
 					]
 				}
 			}
 		},
 		{
 			"required": true,
-			"displayName": "Broadcast Service Id",
+			"displayName": "Broadcast Service ID",
 			"name": "broadcastServiceId",
 			"type": "number",
 			"default": 0,
@@ -197,7 +197,7 @@ export const spotInsertionsDescription: INodeProperties[] = [
 						"Spot Insertions"
 					],
 					"operation": [
-						"POST Api V 2 Spotinsertions"
+						"POST API v2 Spotinsertions"
 					]
 				}
 			}
@@ -222,7 +222,7 @@ export const spotInsertionsDescription: INodeProperties[] = [
 						"Spot Insertions"
 					],
 					"operation": [
-						"POST Api V 2 Spotinsertions"
+						"POST API v2 Spotinsertions"
 					]
 				}
 			}
@@ -248,13 +248,13 @@ export const spotInsertionsDescription: INodeProperties[] = [
 						"Spot Insertions"
 					],
 					"operation": [
-						"POST Api V 2 Spotinsertions"
+						"POST API v2 Spotinsertions"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Customer Id",
+			"displayName": "Customer ID",
 			"name": "customerId",
 			"type": "number",
 			"default": 0,
@@ -273,7 +273,7 @@ export const spotInsertionsDescription: INodeProperties[] = [
 						"Spot Insertions"
 					],
 					"operation": [
-						"POST Api V 2 Spotinsertions"
+						"POST API v2 Spotinsertions"
 					]
 				}
 			}
@@ -299,7 +299,7 @@ export const spotInsertionsDescription: INodeProperties[] = [
 						"Spot Insertions"
 					],
 					"operation": [
-						"POST Api V 2 Spotinsertions"
+						"POST API v2 Spotinsertions"
 					]
 				}
 			}
@@ -325,13 +325,13 @@ export const spotInsertionsDescription: INodeProperties[] = [
 						"Spot Insertions"
 					],
 					"operation": [
-						"POST Api V 2 Spotinsertions"
+						"POST API v2 Spotinsertions"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Id",
+			"displayName": "ID",
 			"name": "id",
 			"type": "number",
 			"default": 0,
@@ -350,14 +350,14 @@ export const spotInsertionsDescription: INodeProperties[] = [
 						"Spot Insertions"
 					],
 					"operation": [
-						"POST Api V 2 Spotinsertions"
+						"POST API v2 Spotinsertions"
 					]
 				}
 			}
 		},
 		{
 			"required": true,
-			"displayName": "Program Id",
+			"displayName": "Program ID",
 			"name": "programId",
 			"type": "number",
 			"default": 0,
@@ -376,7 +376,7 @@ export const spotInsertionsDescription: INodeProperties[] = [
 						"Spot Insertions"
 					],
 					"operation": [
-						"POST Api V 2 Spotinsertions"
+						"POST API v2 Spotinsertions"
 					]
 				}
 			}
@@ -402,7 +402,7 @@ export const spotInsertionsDescription: INodeProperties[] = [
 						"Spot Insertions"
 					],
 					"operation": [
-						"POST Api V 2 Spotinsertions"
+						"POST API v2 Spotinsertions"
 					]
 				}
 			}
@@ -428,7 +428,7 @@ export const spotInsertionsDescription: INodeProperties[] = [
 						"Spot Insertions"
 					],
 					"operation": [
-						"POST Api V 2 Spotinsertions"
+						"POST API v2 Spotinsertions"
 					]
 				}
 			}
@@ -447,7 +447,7 @@ export const spotInsertionsDescription: INodeProperties[] = [
 						"Spot Insertions"
 					],
 					"operation": [
-						"DELETE Api V 2 Spotinsertions"
+						"DELETE API v2 Spotinsertions"
 					]
 				}
 			}

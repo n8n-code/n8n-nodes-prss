@@ -8,7 +8,7 @@ import type {
 export class PrssApi implements ICredentialType {
 	name = 'N8nDevPrssApi';
 
-	displayName = 'prss API';
+	displayName = 'Prss API';
 
 	icon: Icon = { light: 'file:../nodes/Prss/prss.svg', dark: 'file:../nodes/Prss/prss.dark.svg' };
 
@@ -22,7 +22,7 @@ export class PrssApi implements ICredentialType {
 			default: '',
 			required: true,
 			placeholder: 'https://api.example.com',
-			description: 'The base URL of your prss API server',
+			description: 'The base URL of your Prss API server',
 		},
 		{
 			displayName: 'API Key',

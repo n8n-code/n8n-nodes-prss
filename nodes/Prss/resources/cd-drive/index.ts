@@ -15,8 +15,8 @@ export const cdDriveDescription: INodeProperties[] = [
 			},
 			"options": [
 				{
-					"name": "POST Api V 2 Cddrive Files Content",
-					"value": "POST Api V 2 Cddrive Files Content",
+					"name": "POST API v2 Cddrive Files Content",
+					"value": "POST API v2 Cddrive Files Content",
 					"action": "Upload a file.",
 					"description": "Upload a file to the customer's private CD Drive.",
 					"routing": {
@@ -27,8 +27,8 @@ export const cdDriveDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "DELETE Api V 2 Cddrive Files",
-					"value": "DELETE Api V 2 Cddrive Files",
+					"name": "DELETE API v2 Cddrive Files",
+					"value": "DELETE API v2 Cddrive Files",
 					"action": "Delete a file.",
 					"description": "Delete a file from the customer's private CD Drive.",
 					"routing": {
@@ -39,8 +39,8 @@ export const cdDriveDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "GET Api V 2 Cddrive Files",
-					"value": "GET Api V 2 Cddrive Files",
+					"name": "GET API v2 Cddrive Files",
+					"value": "GET API v2 Cddrive Files",
 					"action": "Get file information.",
 					"description": "Get the information about a file in the customer's private CD Drive.",
 					"routing": {
@@ -51,8 +51,8 @@ export const cdDriveDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "GET Api V 2 Cddrive Files Content",
-					"value": "GET Api V 2 Cddrive Files Content",
+					"name": "GET API v2 Cddrive Files Content",
+					"value": "GET API v2 Cddrive Files Content",
 					"action": "UNDER DEVELOPMENT - Download a file.",
 					"description": "Download a file from the customer's private CD Drive.",
 					"routing": {
@@ -63,8 +63,8 @@ export const cdDriveDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "POST Api V 2 Cddrive Folders",
-					"value": "POST Api V 2 Cddrive Folders",
+					"name": "POST API v2 Cddrive Folders",
+					"value": "POST API v2 Cddrive Folders",
 					"action": "Create a folder.",
 					"description": "Create a new folder in the customer's private CD Drive.",
 					"routing": {
@@ -75,8 +75,8 @@ export const cdDriveDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "DELETE Api V 2 Cddrive Folders",
-					"value": "DELETE Api V 2 Cddrive Folders",
+					"name": "DELETE API v2 Cddrive Folders",
+					"value": "DELETE API v2 Cddrive Folders",
 					"action": "UNDER DEVELOPMENT - Delete a folder.",
 					"description": "Delete a file from the customer's private CD Drive.",
 					"routing": {
@@ -87,8 +87,8 @@ export const cdDriveDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "GET Api V 2 Cddrive Folders",
-					"value": "GET Api V 2 Cddrive Folders",
+					"name": "GET API v2 Cddrive Folders",
+					"value": "GET API v2 Cddrive Folders",
 					"action": "UNDER DEVELOPMENT - Get folder information.",
 					"description": "Get the information about a folder in the customer's private CD Drive.",
 					"routing": {
@@ -99,8 +99,8 @@ export const cdDriveDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "GET Api V 2 Cddrive Folders Items",
-					"value": "GET Api V 2 Cddrive Folders Items",
+					"name": "GET API v2 Cddrive Folders Items",
+					"value": "GET API v2 Cddrive Folders Items",
 					"action": "Get the items in the folder.",
 					"description": "Get the information about a folder in the customer's private CD Drive.",
 					"routing": {
@@ -127,7 +127,7 @@ export const cdDriveDescription: INodeProperties[] = [
 						"CD Drive"
 					],
 					"operation": [
-						"POST Api V 2 Cddrive Files Content"
+						"POST API v2 Cddrive Files Content"
 					]
 				}
 			}
@@ -151,7 +151,7 @@ export const cdDriveDescription: INodeProperties[] = [
 						"CD Drive"
 					],
 					"operation": [
-						"POST Api V 2 Cddrive Files Content"
+						"POST API v2 Cddrive Files Content"
 					]
 				}
 			}
@@ -167,7 +167,7 @@ export const cdDriveDescription: INodeProperties[] = [
 						"CD Drive"
 					],
 					"operation": [
-						"POST Api V 2 Cddrive Files Content"
+						"POST API v2 Cddrive Files Content"
 					]
 				}
 			}
@@ -186,7 +186,7 @@ export const cdDriveDescription: INodeProperties[] = [
 						"CD Drive"
 					],
 					"operation": [
-						"DELETE Api V 2 Cddrive Files"
+						"DELETE API v2 Cddrive Files"
 					]
 				}
 			}
@@ -205,7 +205,7 @@ export const cdDriveDescription: INodeProperties[] = [
 						"CD Drive"
 					],
 					"operation": [
-						"GET Api V 2 Cddrive Files"
+						"GET API v2 Cddrive Files"
 					]
 				}
 			}
@@ -224,7 +224,7 @@ export const cdDriveDescription: INodeProperties[] = [
 						"CD Drive"
 					],
 					"operation": [
-						"GET Api V 2 Cddrive Files Content"
+						"GET API v2 Cddrive Files Content"
 					]
 				}
 			}
@@ -248,7 +248,7 @@ export const cdDriveDescription: INodeProperties[] = [
 						"CD Drive"
 					],
 					"operation": [
-						"GET Api V 2 Cddrive Files Content"
+						"GET API v2 Cddrive Files Content"
 					]
 				}
 			}
@@ -267,7 +267,7 @@ export const cdDriveDescription: INodeProperties[] = [
 						"CD Drive"
 					],
 					"operation": [
-						"POST Api V 2 Cddrive Folders"
+						"POST API v2 Cddrive Folders"
 					]
 				}
 			}
@@ -283,7 +283,7 @@ export const cdDriveDescription: INodeProperties[] = [
 						"CD Drive"
 					],
 					"operation": [
-						"POST Api V 2 Cddrive Folders"
+						"POST API v2 Cddrive Folders"
 					]
 				}
 			}
@@ -302,7 +302,7 @@ export const cdDriveDescription: INodeProperties[] = [
 						"CD Drive"
 					],
 					"operation": [
-						"DELETE Api V 2 Cddrive Folders"
+						"DELETE API v2 Cddrive Folders"
 					]
 				}
 			}
@@ -327,7 +327,7 @@ export const cdDriveDescription: INodeProperties[] = [
 						"CD Drive"
 					],
 					"operation": [
-						"DELETE Api V 2 Cddrive Folders"
+						"DELETE API v2 Cddrive Folders"
 					]
 				}
 			}
@@ -346,7 +346,7 @@ export const cdDriveDescription: INodeProperties[] = [
 						"CD Drive"
 					],
 					"operation": [
-						"GET Api V 2 Cddrive Folders"
+						"GET API v2 Cddrive Folders"
 					]
 				}
 			}
@@ -365,7 +365,7 @@ export const cdDriveDescription: INodeProperties[] = [
 						"CD Drive"
 					],
 					"operation": [
-						"GET Api V 2 Cddrive Folders Items"
+						"GET API v2 Cddrive Folders Items"
 					]
 				}
 			}
@@ -390,7 +390,7 @@ export const cdDriveDescription: INodeProperties[] = [
 						"CD Drive"
 					],
 					"operation": [
-						"GET Api V 2 Cddrive Folders Items"
+						"GET API v2 Cddrive Folders Items"
 					]
 				}
 			}
@@ -415,7 +415,7 @@ export const cdDriveDescription: INodeProperties[] = [
 						"CD Drive"
 					],
 					"operation": [
-						"GET Api V 2 Cddrive Folders Items"
+						"GET API v2 Cddrive Folders Items"
 					]
 				}
 			}

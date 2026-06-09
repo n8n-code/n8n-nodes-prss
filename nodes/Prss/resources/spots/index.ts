@@ -15,8 +15,8 @@ export const spotsDescription: INodeProperties[] = [
 			},
 			"options": [
 				{
-					"name": "GET Api V 2 Spots",
-					"value": "GET Api V 2 Spots",
+					"name": "GET API v2 Spots",
+					"value": "GET API v2 Spots",
 					"action": "Returns the spots matching the query parameters.",
 					"description": "Returns the spots matching the query parameters.",
 					"routing": {
@@ -27,8 +27,8 @@ export const spotsDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "POST Api V 2 Spots",
-					"value": "POST Api V 2 Spots",
+					"name": "POST API v2 Spots",
+					"value": "POST API v2 Spots",
 					"action": "Creates a new spot.",
 					"description": "Creates a new spot.",
 					"routing": {
@@ -39,8 +39,8 @@ export const spotsDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "DELETE Api V 2 Spots",
-					"value": "DELETE Api V 2 Spots",
+					"name": "DELETE API v2 Spots",
+					"value": "DELETE API v2 Spots",
 					"action": "Deletes the spot with the given ID.",
 					"description": "Deletes the spot with the given ID.",
 					"routing": {
@@ -67,7 +67,7 @@ export const spotsDescription: INodeProperties[] = [
 						"Spots"
 					],
 					"operation": [
-						"GET Api V 2 Spots"
+						"GET API v2 Spots"
 					]
 				}
 			}
@@ -92,7 +92,7 @@ export const spotsDescription: INodeProperties[] = [
 						"Spots"
 					],
 					"operation": [
-						"GET Api V 2 Spots"
+						"GET API v2 Spots"
 					]
 				}
 			}
@@ -117,13 +117,13 @@ export const spotsDescription: INodeProperties[] = [
 						"Spots"
 					],
 					"operation": [
-						"GET Api V 2 Spots"
+						"GET API v2 Spots"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Order By Id",
+			"displayName": "Order By ID",
 			"name": "orderById",
 			"description": "The sort order of the list of spots, based on spot ID. If unspecified, the spots are returned in random order. If using paging to iterate through the results, sort order should be specified.",
 			"default": "asc",
@@ -152,7 +152,7 @@ export const spotsDescription: INodeProperties[] = [
 						"Spots"
 					],
 					"operation": [
-						"GET Api V 2 Spots"
+						"GET API v2 Spots"
 					]
 				}
 			}
@@ -171,7 +171,7 @@ export const spotsDescription: INodeProperties[] = [
 						"Spots"
 					],
 					"operation": [
-						"POST Api V 2 Spots"
+						"POST API v2 Spots"
 					]
 				}
 			}
@@ -187,7 +187,7 @@ export const spotsDescription: INodeProperties[] = [
 						"Spots"
 					],
 					"operation": [
-						"POST Api V 2 Spots"
+						"POST API v2 Spots"
 					]
 				}
 			}
@@ -206,7 +206,7 @@ export const spotsDescription: INodeProperties[] = [
 						"Spots"
 					],
 					"operation": [
-						"DELETE Api V 2 Spots"
+						"DELETE API v2 Spots"
 					]
 				}
 			}

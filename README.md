@@ -53,17 +53,87 @@ That's it. No configuration files. No code. It just works.
 
 ## Resources
 
-| Resource | Operations |
-|----------|------------|
-| Radio DNS | Get the group information document, Get the service information document, Get the program information document |
-| CD Drive | Post upload a file, Delete a file, Get file information, Get under development  download a file, Post create a folder, Delete under development  delete a folder, Get under development  get folder information, Get the items in the folder |
-| Broadcast Services | Gets broadcast services matching the given criteria |
-| Spot Insertions | Get returns the spot insertions matching the query parameters, Post creates a new spot insertion, Deletes the spot insertion with the given id |
-| Programs | Get optimized freetext search for programs using various filters, Get returns the program matching the given id |
-| Episodes | Gets episodes matching the given criteria |
-| Segments | Get returns the segments matching the query parameters, Post creates a new segment, Deletes the segment with the given id, Get under development  returns the audio content segment matching the given id |
-| Pieces | Get returns the pieces matching the query parameters, Post create a new piece, Deletes the piece with the given id |
-| Spots | Get returns the spots matching the query parameters, Post creates a new spot, Deletes the spot with the given id |
+<details>
+<summary><b>Radio DNS</b> (3 operations)</summary>
+
+- Get the group information document
+- Get the service information document
+- Get the program information document
+
+</details>
+
+<details>
+<summary><b>CD Drive</b> (8 operations)</summary>
+
+- Post Upload a file
+- Delete a file
+- Get file information
+- Get UNDER DEVELOPMENT Download a file
+- Post Create a folder
+- Delete UNDER DEVELOPMENT Delete a folder
+- Get UNDER DEVELOPMENT Get folder information
+- Get the items in the folder
+
+</details>
+
+<details>
+<summary><b>Broadcast Services</b> (1 operations)</summary>
+
+- Get s broadcast services matching the given criteria
+
+</details>
+
+<details>
+<summary><b>Spot Insertions</b> (3 operations)</summary>
+
+- Get Returns the spot insertions matching the query parameters
+- Post Creates a new spot insertion
+- Delete s the spot insertion with the given ID
+
+</details>
+
+<details>
+<summary><b>Programs</b> (2 operations)</summary>
+
+- Get Optimized free text search for programs using various filters
+- Get Returns the program matching the given ID
+
+</details>
+
+<details>
+<summary><b>Episodes</b> (1 operations)</summary>
+
+- Get s episodes matching the given criteria
+
+</details>
+
+<details>
+<summary><b>Segments</b> (4 operations)</summary>
+
+- Get Returns the segments matching the query parameters
+- Post Creates a new segment
+- Delete s the segment with the given ID
+- Get UNDER DEVELOPMENT Returns the audio content segment matching the given ID
+
+</details>
+
+<details>
+<summary><b>Pieces</b> (3 operations)</summary>
+
+- Get Returns the pieces matching the query parameters
+- Post Create a new piece
+- Delete s the piece with the given ID
+
+</details>
+
+<details>
+<summary><b>Spots</b> (3 operations)</summary>
+
+- Get Returns the spots matching the query parameters
+- Post Creates a new spot
+- Delete s the spot with the given ID
+
+</details>
 
 ---
 
